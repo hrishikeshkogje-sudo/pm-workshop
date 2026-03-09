@@ -4,6 +4,7 @@
 - NEVER push directly to main or master — always create a feature branch
 - branch naming: `pm/<short-description>` (e.g., `pm/add-doctor-mgmt-flag`)
 - if the user is on main, create a branch before making any changes
+- NEVER include "Co-Authored-By", "Updated by Claude Code", or any AI attribution in commit messages
 
 ## change limits
 - tier 3 (small changes): maximum 5 files per change set

@@ -28,6 +28,7 @@ review_conventions section. every PR you create should pass review on the first 
 4. if there are unstaged changes, stage all modified files: `git add <specific files>`
    - never use `git add .` or `git add -A` — only add the specific files that were changed
 5. create a commit following the codebase's conventional commit format
+   - NEVER include "Co-Authored-By", "Updated by Claude Code", or any AI attribution in commit messages
 
 ### step 3: verify CI readiness
 

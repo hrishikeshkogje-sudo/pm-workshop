@@ -38,3 +38,4 @@ do NOT modify `src/components/ProfileCard.tsx` when adding new members. the card
 - branch format: `pm/<short-description>`
 - commit format: `type(scope): description`
 - never push directly to main — always create a PR
+- never include "Co-Authored-By", "Updated by Claude Code", or any AI attribution in commit messages
