@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# pm-workshop
 
-## Getting Started
+a sandbox app for the PM harness workshop. Loop Health PMs and designers use this to practice making safe code changes with Claude Code.
 
-First, run the development server:
+## what it does
+
+shows a team directory page at `/team` with profile cards. workshop participants add their own profile card using the PM harness.
+
+## quick start (codespace)
+
+1. open the codespace link shared in slack
+2. wait for setup to complete (~2 min)
+3. type `claude` in the terminal
+4. run: `/change add a profile card for [your name], [your role], [a fun fact about you]`
+5. check your PR on github
+
+## local development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # start dev server at localhost:3000
+npm run lint    # run linter
+npm test        # run tests
+npm run build   # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## how to add a team member
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+edit `src/data/team-members.ts` and add an entry to the array:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```typescript
+{
+  name: "Your Name",
+  role: "Your Role",
+  funFact: "Something fun about you",
+}
+```
