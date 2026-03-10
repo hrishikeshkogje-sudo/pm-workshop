@@ -10,4 +10,9 @@ export const teamMembers: TeamMember[] = [
     role: "Engineering Lead",
     funFact: "Can explain any system using only food analogies",
   },
+  {
+    name: "Hrishi",
+    role: "Head of Design",
+    funFact: "A bit much",
+  },
 ];
